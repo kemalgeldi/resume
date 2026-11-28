@@ -1,52 +1,21 @@
+# Kemalgeldi Gurbannyyazov
 
-# Kemalgeldi Gurbannyyazov — Resume
+I'm pursuing a Bachelor of Computer Science (Artificial Intelligence) at Taylor's University. During my robotics software internship at HUMAC, I worked on computer vision, robot control, and an operator dashboard.
 
-Hi! I'm Kemalgeldi, an aspiring Software Developer currently completing my Diploma in Information Technology at Taylor's University, Malaysia.
+[Resume PDF](Kemalgeldi_Gurbannyyazov_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kemalgeldigurbannyyazov/)
 
-I have hands-on experience with Python, robotics software, web development, and Unity game development.
+## Selected projects
 
-I'm interested in junior software development, web development, and remote opportunities where I can continue learning and contribute to real-world projects.
+### [Autonomous Harvesting Robot](https://github.com/kemalgeldi/humac-autonomous-harvesting-robot)
 
-## 📄 My Resume
+ROS 1 visual navigation and RGB-D tree mapping for a Jetson-based research prototype.
 
-**[View My Resume (PDF)](Kemalgeldi_Gurbannyyazov_Resume.pdf)**
+### [HUMAC Robot Dashboard](https://github.com/kemalgeldi/humac-robot-dashboard)
 
-## 💻 Technical Skills
+Flask operator dashboard with a live camera stream, ROS telemetry, mission controls, and manual override.
 
-- **Programming:** Python, Java, C#, PHP, SQL
-- **Web Development:** HTML, CSS, PHP, MySQL
-- **Robotics:** ROS 1, Linux, OpenCV, YOLOv8
-- **Game Development:** Unity, C#
-- **Tools:** Git, GitHub, Visual Studio, XAMPP
+### [Gym Log](https://github.com/kemalgeldi/gym-log)
 
-## 🚀 Projects
+React Native and Expo workout journal with local storage, active workout recovery, and session history.
 
-### 🚀 Rocket Navigation — Unity & C#
-
-A 3D rocket navigation game developed in Unity using C#.
-
-**Features:**
-- Rocket movement and rotation controls
-- Collision detection and crash handling
-- Level transitions
-- Audio and particle effects
-- Moving obstacles
-
-**[View Project on GitHub](https://github.com/kemalgeldi/MyUnityGame)**
-
-More projects will be added as they are documented and prepared for publication.
-
-## 🎓 Education
-
-**Diploma in Information Technology**  
-Taylor's University, Malaysia  
-Expected Graduation: December 2026
-
-## 📬 Connect With Me
-
-- **GitHub:** [github.com/kemalgeldi](https://github.com/kemalgeldi)
-- **LinkedIn:** [linkedin.com/in/kemalgeldigurbannyyazov](https://www.linkedin.com/in/kemalgeldigurbannyyazov)
-
----
-
-*Open to junior developer and remote software development opportunities.*
+I'm open to software engineering internships and junior roles.
